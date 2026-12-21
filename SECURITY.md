@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Main Discord bot of the Sloboda Hospital project, written in TypeScript.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
